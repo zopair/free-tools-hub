@@ -39,6 +39,9 @@ python -m unittest discover -s tests -v
 - Financial outputs are arithmetic estimates, not accounting, tax or investment advice.
 - Gumroad product pages and checkout are external services and follow Gumroad's own behavior.
 
+## Distribution extension
+The repository's original Telegram-keyboard direction is preserved as a follow-on integration. This PR ships the browser tools and tagged Gumroad handoffs only; it does not add a Telegram bot, bot token, or shared `tools.json` catalog yet.
+
 ## Deployment
 Target URL: https://zopair.github.io/free-tools-hub/
 
